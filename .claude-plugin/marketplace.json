@@ -1,0 +1,6 @@
+{
+  "name": "auto-deck",
+  "owner": {"name": "dkdk111"},
+  "description": "Interview-driven presentation builder for Claude Code",
+  "plugins": [{"name": "auto-deck", "source": "./", "description": "Interview-driven presentation builder"}]
+}

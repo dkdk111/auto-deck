@@ -1,0 +1,31 @@
+<!--
+{"key": "13", "title": "직접 그리기", "time": "0:40", "say": "장 안 스크립트로 직접 그리는 연결 예시입니다. 넘기면 점이 모입니다.", "name": "canvas_hook", "beats": 2, "beatdur": 1.4}
+-->
+<style>.cv{position:absolute;left:var(--x0);top:300px}</style>
+<h1>직접 그리기</h1>
+<canvas class="cv" width="1664" height="640"></canvas>
+<script>
+(function (s) {
+  var g = s.querySelector("canvas").getContext("2d"), t = 0, goal = 0, raf = 0;
+  var color = getComputedStyle(document.documentElement).getPropertyValue("--accent").trim();
+  function draw() {
+    t += (goal - t) * .08;
+    if (Math.abs(goal - t) < .002) t = goal;
+    g.clearRect(0, 0, 1664, 640);
+    g.fillStyle = color;
+    for (var i = 0; i < 240; i++) {
+      var sx = (i * 397) % 1600 + 32, sy = (i * 211) % 600 + 20;
+      var ex = 592 + (i % 24) * 21, ey = 220 + Math.floor(i / 24) * 21;
+      g.beginPath();
+      g.arc(sx + (ex - sx) * t, sy + (ey - sy) * t, 7, 0, 7);
+      g.fill();
+    }
+    raf = t === goal ? 0 : requestAnimationFrame(draw);
+  }
+  new MutationObserver(function () {
+    if (!s.classList.contains("in")) return;
+    goal = +s.dataset.beat > 1 ? 1 : 0;
+    if (!raf) raf = requestAnimationFrame(draw);
+  }).observe(s, { attributes: true, attributeFilter: ["class", "data-beat"] });
+})(document.currentScript.closest("section"));
+</script>

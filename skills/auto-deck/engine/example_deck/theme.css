@@ -1,0 +1,13 @@
+/* 예시 테마: 색과 크기 단계만. 실제 덱은 고른 취향(기획/06_취향.md)에서 출발한다 */
+:root{--bg:#ffffff;--ink:#16181d;--sub:#474c58;--src:#6b7180;--line:#e3e5ea;--accent:#2e62c9;
+  --dbg:#14161b;--dink:#eceef2;--dsub:#b4b9c3;--daccent:#7daafd;--x0:128px;--ease:cubic-bezier(.65,0,.35,1)}
+.t140{font-size:140px;line-height:1.1;letter-spacing:-.03em;font-weight:800}
+.t72{font-size:72px;line-height:1.2;letter-spacing:-.03em;font-weight:800}
+.t36{font-size:36px;line-height:1.5;color:var(--sub)}
+.box{position:absolute;left:var(--x0);top:46%;transform:translateY(-50%)}
+[data-a]{opacity:0;transform:translateY(24px);transition:opacity .6s var(--ease),transform .8s var(--ease)}
+section.in [data-a="1"],section.b2 [data-a="2"],section.b3 [data-a="3"]{opacity:1;transform:none}
+section.done [data-a]{transition:none}
+.steps{display:flex;gap:56px;margin-top:56px}
+.steps div{font-size:48px;font-weight:700;color:var(--accent)}
+.mark{position:absolute;right:var(--x0);top:50%;width:320px;height:320px;transform:translateY(-50%)}

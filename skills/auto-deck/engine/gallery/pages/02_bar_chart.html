@@ -1,0 +1,5 @@
+<!--
+{"key": "2", "title": "막대 비교", "time": "0:40", "say": "값의 크기를 견줄 때 씁니다. 강조는 한 계열만 합니다.", "name": "bar_chart"}
+-->
+<style>.bars{display:flex;flex-direction:column;gap:48px}.row{display:grid;grid-template-columns:260px 1fr;align-items:center;font-size:36px}.bar{height:84px;width:var(--w);background:var(--line);transform-origin:left;transform:scaleX(0);transition:transform .9s var(--ease);position:relative}.bar b{position:absolute;left:calc(100% + 24px);top:18px;font-size:36px}.row.hi .bar{background:var(--accent)}section.in .bar{transform:scaleX(1)}.bar b{opacity:0;transition:opacity .3s .8s}section.in .bar b{opacity:1}</style>
+<h1>막대 비교</h1><div class="area bars"><div class="row"><span>이전</span><div class="bar" style="--w:80%"><b>80</b></div></div><div class="row hi"><span>이후</span><div class="bar" style="--w:30%"><b>30</b></div></div></div>

@@ -1,0 +1,9 @@
+{
+  "name": "auto-deck",
+  "version": "1.0.0",
+  "description": "Interview-driven slide decks: finds where you are, proposes the storyline and slide-by-slide plan for your approval, picks a look with you, then builds HTML, PDF and speaker script.",
+  "author": {"name": "dkdk111"},
+  "license": "MIT",
+  "repository": "https://github.com/dkdk111/auto-deck",
+  "keywords": ["presentation", "slides", "deck", "html", "korean"]
+}
