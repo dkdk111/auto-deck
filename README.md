@@ -109,7 +109,7 @@ Say what to change, for example "make slide 3 a comparison". It edits and rebuil
 
 ## Good to know
 
-- Tested on macOS. Windows is handled in code but not yet tested.
+- The full flow was tried on macOS only. Package checks run on Windows and Linux in CI, but building a whole deck there has not been tried.
 - Your files stay on your machine. Nothing is uploaded or published without asking.
 - Image generation drives the ChatGPT website in your own browser. Check its terms of service before using it.
 - No PowerPoint export. PDF pages are images.
